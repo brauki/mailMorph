@@ -1,0 +1,18 @@
+## Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Logs and temporary files
+*.log
+build_log.txt
+*.db
+*.db-shm
+*.db-wal
+sqlite_mcp_server.db
+
+## VS Code
+.vscode/
