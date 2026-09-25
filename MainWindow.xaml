@@ -313,9 +313,8 @@
             <!-- Header -->
             <Grid Grid.Row="0" Margin="20,15">
                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                    <Image Source="/Assets/AppIcon.png" Width="30" Height="30" Margin="0,0,10,0" VerticalAlignment="Center" RenderOptions.BitmapScalingMode="HighQuality"/>
-                    <TextBlock Text="mail" FontSize="26" Foreground="#007ACC" FontWeight="Bold" VerticalAlignment="Center"/>
-                    <TextBlock Text="Morph" FontSize="26" Foreground="White" FontWeight="Light" VerticalAlignment="Center"/>
+                    <TextBlock Text="mail" FontSize="26" Foreground="#007ACC" FontWeight="Bold"/>
+                    <TextBlock Text="Morph" FontSize="26" Foreground="White" FontWeight="Light"/>
                     <!-- Clickable Version Badge for Changelog -->
                     <Button Click="VersionBadge_Click" Margin="10,0,0,0" VerticalAlignment="Center" 
                             Background="#222222" Cursor="Hand" ToolTip="Klicken für Changelog / Versionshistorie">
