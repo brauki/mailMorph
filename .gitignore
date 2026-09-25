@@ -16,3 +16,8 @@ sqlite_mcp_server.db
 
 ## VS Code
 .vscode/
+
+## Graphify & Installer
+graphify-out/
+installer/
+publish/
