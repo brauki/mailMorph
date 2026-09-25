@@ -29,15 +29,9 @@ public static class ExplorerIntegrationService
     {
         try
         {
-            var exePath = Process.GetCurrentProcess().MainModule?.FileName;
-            if (string.IsNullOrEmpty(exePath) || !File.Exists(exePath))
-            {
-                exePath = Assembly.GetExecutingAssembly().Location;
-                if (exePath.EndsWith(".dll", StringComparison.OrdinalIgnoreCase))
-                {
-                    exePath = Path.ChangeExtension(exePath, ".exe");
-                }
-            }
+            var exePath = Environment.ProcessPath 
+                ?? Process.GetCurrentProcess().MainModule?.FileName 
+                ?? Path.Combine(AppContext.BaseDirectory, "mailMorph.exe");
 
             if (enable)
             {
