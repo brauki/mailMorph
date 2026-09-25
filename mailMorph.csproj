@@ -8,13 +8,19 @@
     <UseWPF>true</UseWPF>
 
     <!-- Versioning -->
-    <Version>1.2.0</Version>
-    <AssemblyVersion>1.2.0.0</AssemblyVersion>
-    <FileVersion>1.2.0.0</FileVersion>
-    <InformationalVersion>1.2.0</InformationalVersion>
+    <Version>1.2.1</Version>
+    <AssemblyVersion>1.2.1.0</AssemblyVersion>
+    <FileVersion>1.2.1.0</FileVersion>
+    <InformationalVersion>1.2.1</InformationalVersion>
     <Product>mailMorph</Product>
     <Company>Thomas Braukmann</Company>
+    <ApplicationIcon>Assets\mailMorph.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\mailMorph.ico" />
+    <Resource Include="Assets\AppIcon.png" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="MsgReader" Version="6.1.2" />
