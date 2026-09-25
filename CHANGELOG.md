@@ -4,8 +4,8 @@ Alle relevanten Änderungen am Projekt **mailMorph** werden in diesem Dokument f
 
 ## [v1.2.1] - 2026-09-25
 ### Hinzugefügt
-- **Neues Modernes App-Icon (Dual-Flow Möbius Conversion)**:
-  - Hochwertiges 3D-Design mit dynamischem E-Mail-Konvertierungsfluss (Outlook-Blau & Electric Cyan).
+- **Neues Modernes App-Icon (Holographic Energy Morph)**:
+  - Hochwertiges 3D-Design mit leuchtendem, holografischem Briefumschlag und dynamischen Konvertierungs-Partikeln auf dunklem Titan-Rahmen.
   - Multi-Resolution `.ico`-Datei (`Assets/mailMorph.ico`) für `.exe`, Windows-Taskleiste und Desktop.
   - Integration von `Assets/AppIcon.png` im WPF-Fenster und direkt im Header der Benutzeroberfläche.
 

@@ -1,0 +1,140 @@
+{
+  "App.xaml": {
+    "mtime": 1767357860.778885,
+    "seen": 1790315881.5021243,
+    "ast_hash": "fbeb06da45c633865472549b1403ef35",
+    "semantic_hash": ""
+  },
+  "App.xaml.cs": {
+    "mtime": 1790249428.8045108,
+    "seen": 1790315881.5021296,
+    "ast_hash": "3de5292cccbf7cd391df98af14311eae",
+    "semantic_hash": ""
+  },
+  "Converters/InverseBooleanConverter.cs": {
+    "mtime": 1790247073.447736,
+    "seen": 1790315881.502132,
+    "ast_hash": "108d233e24040e947abccc2b1e72db0b",
+    "semantic_hash": ""
+  },
+  "MainWindow.xaml": {
+    "mtime": 1790315838.79118,
+    "seen": 1790315881.5021331,
+    "ast_hash": "0d1da0d6aa58fab6fb0af2ace59dfed6",
+    "semantic_hash": ""
+  },
+  "MainWindow.xaml.cs": {
+    "mtime": 1790248759.8695939,
+    "seen": 1790315881.5021343,
+    "ast_hash": "1c7ff4154bfc3eca5f7ae90f9d7ddb0b",
+    "semantic_hash": ""
+  },
+  "Models/ConversionResult.cs": {
+    "mtime": 1790247019.3551693,
+    "seen": 1790315881.5021353,
+    "ast_hash": "267ac4911ea651bdf1c69b3894623142",
+    "semantic_hash": ""
+  },
+  "Models/EmailFileItem.cs": {
+    "mtime": 1790249359.2833228,
+    "seen": 1790315881.5021365,
+    "ast_hash": "7d331ba551146a4595577d2965c9adfe",
+    "semantic_hash": ""
+  },
+  "Models/OverwriteStrategy.cs": {
+    "mtime": 1790249354.1354785,
+    "seen": 1790315881.5021377,
+    "ast_hash": "ca6ee39fce3ec74ed73932d0ce7c93a3",
+    "semantic_hash": ""
+  },
+  "Models/TargetFormat.cs": {
+    "mtime": 1790247035.2607582,
+    "seen": 1790315881.5021386,
+    "ast_hash": "7cf543c92f68f18005566f33e8eab488",
+    "semantic_hash": ""
+  },
+  "Services/EmailConversionService.cs": {
+    "mtime": 1790252130.7458904,
+    "seen": 1790315881.5021398,
+    "ast_hash": "9f17bf6d7fe776f1ae373e33696de943",
+    "semantic_hash": ""
+  },
+  "Services/ExplorerIntegrationService.cs": {
+    "mtime": 1790249407.8421013,
+    "seen": 1790315881.502141,
+    "ast_hash": "559e5865dd51942164ea6e4389b59b4f",
+    "semantic_hash": ""
+  },
+  "Services/IEmailConversionService.cs": {
+    "mtime": 1790249364.5135262,
+    "seen": 1790315881.5021422,
+    "ast_hash": "dcb2d6bafa43f74db0a4c2c034e90439",
+    "semantic_hash": ""
+  },
+  "ViewModels/MainViewModel.cs": {
+    "mtime": 1790253091.6653674,
+    "seen": 1790315881.5021434,
+    "ast_hash": "d8e40a3fabc0d5d023ea8f6e7da63b8f",
+    "semantic_hash": ""
+  },
+  "ViewModels/RelayCommand.cs": {
+    "mtime": 1790247053.8449063,
+    "seen": 1790315881.5021446,
+    "ast_hash": "8b7f35e0d0a4a53173290a08d140abc8",
+    "semantic_hash": ""
+  },
+  "ViewModels/ViewModelBase.cs": {
+    "mtime": 1790247049.1582026,
+    "seen": 1790315881.5021455,
+    "ast_hash": "adee0ca82388b36ade3ca04e276a1f61",
+    "semantic_hash": ""
+  },
+  "Views/ChangelogWindow.xaml": {
+    "mtime": 1790252444.465264,
+    "seen": 1790315881.5021465,
+    "ast_hash": "a9339537cade4a7e5c94aea9a1302532",
+    "semantic_hash": ""
+  },
+  "Views/ChangelogWindow.xaml.cs": {
+    "mtime": 1790248745.501925,
+    "seen": 1790315881.5021477,
+    "ast_hash": "e0f8c4b37f974a7c87e2f2b4e40352d5",
+    "semantic_hash": ""
+  },
+  "mailMorph.csproj": {
+    "mtime": 1790315853.9892054,
+    "seen": 1790315881.5021486,
+    "ast_hash": "867232a5a5d5c6622be84bfad389cf35",
+    "semantic_hash": ""
+  },
+  "tests/mailMorph.Tests/ConversionTests.cs": {
+    "mtime": 1790249631.995898,
+    "seen": 1790315881.5021493,
+    "ast_hash": "c469af6e8c22e766a2b3f431bfe329ad",
+    "semantic_hash": ""
+  },
+  "tests/mailMorph.Tests/mailMorph.Tests.csproj": {
+    "mtime": 1790249627.0680406,
+    "seen": 1790315881.5021503,
+    "ast_hash": "243a300ce6317353ab60fdbf9f34210a",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1790315849.7484374,
+    "seen": 1790315881.5021515,
+    "ast_hash": "74ee790cc06d8b98b1d4492d3a932ab6",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1790253276.7181072,
+    "seen": 1790315881.5021524,
+    "ast_hash": "c629c959f883007bcac83a6cceca22f2",
+    "semantic_hash": ""
+  },
+  "Assets/AppIcon.png": {
+    "mtime": 1790315705.7901642,
+    "seen": 1790315881.5021536,
+    "ast_hash": "7344e97fd36878a6955b156794b9c3ae",
+    "semantic_hash": ""
+  }
+}
