@@ -6,10 +6,15 @@
 
 ## Features
 
-- **Bidirektionale Konvertierung**:
-  - `MSG → EML` (via *MsgReader* & *MimeKit*)
-  - `EML → MSG` (via *MimeKit* & *MsgKit*)
-  - Modus: Auto (Entgegengesetzt), Nur EML, Nur MSG.
+- **Gezielte Formatkonvertierung**:
+  - `MSG → EML` (via *MsgReader* & *MimeKit*) – Konvertierung zu RFC 822 EML.
+  - `EML → MSG` (via *MimeKit* & *MsgKit*) – Konvertierung zu Outlook Compound Message.
+  - Eindeutige Zielformatauswahl: *Nur zu EML* oder *Nur zu MSG* (kein unklarer Mischbetrieb mehr).
+- **Zielformat-spezifische Ordner- & Laufwerkssuche**:
+  - Rekursive Ordner- und Laufwerkssuche richtet sich strikt nach dem eingestellten Zielformat.
+  - Bei Ziel *Nur zu EML*: Es werden **nur `.msg`**-Dateien durchsucht, gefunden und in die Warteschlange geladen.
+  - Bei Ziel *Nur zu MSG*: Es werden **nur `.eml`**-Dateien durchsucht, gefunden und in die Warteschlange geladen.
+  - Dynamisch angepasste Dateifilter im Dateiauswahldialog.
 - **Rekursive Ordner- & Laufwerksauswahl**:
   - Ganze Ordnerbäume oder Laufwerke per Drag & Drop oder Auswahldialog rekursiv einlesen.
   - Optionales Beibehalten der relativen Unterordnerstruktur im Ausgabeverzeichnis.
@@ -35,19 +40,26 @@
   - Abgerundetes rahmenloses Dark-Theme mit dynamischen Titelleisten-Schaltflächen und modernem Dropdown-Design.
 - **Automatisierte Testsuite**:
   - Integrierte xUnit-Tests zur Verifikation der Konvertierungs- und Serialisierungslogik.
+- **Windows-Installer (Inno Setup)**:
+  - Vorkonfiguriertes Inno Setup-Skript (`installer.iss`) für die einfache Installation als Standalone-Anwendung (Self-Contained x64).
 
 ---
 
 ## Systemvoraussetzungen
 
-- **Betriebssystem**: Windows 10 / Windows 11
-- **Laufzeitumgebung / SDK**: .NET 8.0 Windows Desktop SDK
+- **Betriebssystem**: Windows 10 / Windows 11 (x64)
+- **Laufzeitumgebung / SDK**: .NET 8.0 Windows Desktop SDK (nur für Entwicklung/Build; die Setup-Version ist autark)
 
 ---
 
 ## Schnellstart
 
-### Build & Ausführung
+### Installation via Setup
+
+Führen Sie einfach die Installationsdatei im Ordner `installer/` aus:
+- `installer/mailMorph_Setup_1.2.2.exe`
+
+### Build & Ausführung aus dem Quellcode
 
 ```powershell
 # Repository klonen
@@ -62,6 +74,10 @@ dotnet test tests/mailMorph.Tests/mailMorph.Tests.csproj
 
 # Anwendung starten
 dotnet run
+
+# Eigenständigen Windows-Installer kompilieren
+dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o publish
+iscc installer.iss
 ```
 
 ---
@@ -70,12 +86,15 @@ dotnet run
 
 ```
 mailMorph/
+├── Assets/                     # Anwendungs-Icons (.ico, .png)
 ├── Converters/                 # XAML Value Converters
 ├── Models/                     # Datenmodelle (EmailFileItem, TargetFormat, etc.)
 ├── Services/                   # EmailConversionService, ExplorerIntegrationService
 ├── ViewModels/                 # MVVM ViewModels (MainViewModel, RelayCommand)
 ├── Views/                      # Zusätzliche Fenster (ChangelogWindow)
 ├── tests/                      # xUnit Testsuite (mailMorph.Tests)
+├── installer/                  # Erstellte Windows Setup Executables
+├── installer.iss               # Inno Setup Script
 ├── App.xaml / App.xaml.cs      # WPF App Lifecycle & CLI-Argumente
 ├── MainWindow.xaml / .cs       # Haupt-UI & Drag & Drop Handling
 └── CHANGELOG.md                # Versionshistorie
@@ -86,4 +105,4 @@ mailMorph/
 ## Lizenz & Autor
 
 - **Autor**: Thomas Braukmann
-- **Version**: 1.2.0
+- **Version**: 1.2.2

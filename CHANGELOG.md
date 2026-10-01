@@ -2,6 +2,21 @@
 
 Alle relevanten Änderungen am Projekt **mailMorph** werden in diesem Dokument festgehalten.
 
+## [v1.2.2] - 2026-10-01
+### Hinzugefügt
+- **Zielformat-spezifische Ordner- & Laufwerkssuche**:
+  - Die rekursive Suche richtet sich nach dem gewählten Zielformat (bei Ziel EML werden nur `.msg` gefunden, bei Ziel MSG nur `.eml`).
+  - Transparente Anzeige des aktiven Filters im Statusbalken während des Scans.
+  - Dynamischer Filter im Dateiauswahldialog passend zum Zielformat.
+- **Windows-Installer & Verteilung**:
+  - Aktualisiertes Setup-Paket `mailMorph_Setup_1.2.2.exe` (Self-Contained x64, kein .NET SDK auf dem Zielrechner erforderlich).
+
+### Geändert & Entfernt
+- **Modus 'Auto (Entgegengesetzt)' entfernt**:
+  - Vollständige Bereinigung des `TargetFormat.Auto`-Modus für eine klare, deterministische Trennung der Konvertierungsrichtungen.
+
+---
+
 ## [v1.2.1] - 2026-09-25
 ### Hinzugefügt
 - **Neues Modernes App-Icon (Holographic Energy Morph)**:
