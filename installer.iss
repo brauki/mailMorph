@@ -2,7 +2,7 @@
 ; Automatischer Windows-Installer
 
 #define MyAppName "mailMorph"
-#define MyAppVersion "1.2.1"
+#define MyAppVersion "1.2.2"
 #define MyAppPublisher "Thomas Braukmann"
 #define MyAppExeName "mailMorph.exe"
 #define MyOutputDir "installer"
