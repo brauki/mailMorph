@@ -66,12 +66,25 @@
             <Border Grid.Row="1" Background="#141414" CornerRadius="8" Padding="15" BorderBrush="#2A2A2A" BorderThickness="1">
                 <ScrollViewer VerticalScrollBarVisibility="Auto">
                     <StackPanel>
-                        <!-- Version 1.2.0 -->
+                        <!-- Version 1.2.2 -->
                         <Border Background="#1C2E3D" CornerRadius="6" Padding="12" Margin="0,0,0,15">
                             <StackPanel>
                                 <Grid>
-                                    <TextBlock Text="Version 1.2.0" FontWeight="Bold" FontSize="15" Foreground="#00A2FF"/>
-                                    <TextBlock Text="24.09.2026 (Aktuell)" HorizontalAlignment="Right" Foreground="#7799BB" FontSize="12"/>
+                                    <TextBlock Text="Version 1.2.2" FontWeight="Bold" FontSize="15" Foreground="#00A2FF"/>
+                                    <TextBlock Text="01.10.2026 (Aktuell)" HorizontalAlignment="Right" Foreground="#7799BB" FontSize="12"/>
+                                </Grid>
+                                <TextBlock Text="• Zielformat-spezifische Ordner- &amp; Laufwerkssuche (EML-Ziel findet nur .msg, MSG-Ziel nur .eml)" Foreground="#CCCCCC" Margin="0,8,0,2"/>
+                                <TextBlock Text="• Dynamische Filteranpassung im Dateiauswahldialog basierend auf dem Zielformat" Foreground="#CCCCCC" Margin="0,2,0,2"/>
+                                <TextBlock Text="• Modus 'Auto (Entgegengesetzt)' vollständig entfernt – klare Trennung nach Zielformat" Foreground="#CCCCCC" Margin="0,2,0,0"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Version 1.2.0 -->
+                        <Border Background="#202020" CornerRadius="6" Padding="12" Margin="0,0,0,15">
+                            <StackPanel>
+                                <Grid>
+                                    <TextBlock Text="Version 1.2.0" FontWeight="Bold" FontSize="15" Foreground="#AAAAAA"/>
+                                    <TextBlock Text="24.09.2026" HorizontalAlignment="Right" Foreground="#666666" FontSize="12"/>
                                 </Grid>
                                 <TextBlock Text="• Wählbares Zielverzeichnis (optional mit Unterordnerstruktur)" Foreground="#CCCCCC" Margin="0,8,0,2"/>
                                 <TextBlock Text="• Duplikat-Strategie (Überschreiben, Umbenennen, Überspringen)" Foreground="#CCCCCC" Margin="0,2,0,2"/>

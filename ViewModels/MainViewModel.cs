@@ -218,10 +218,12 @@ public class MainViewModel : ViewModelBase
     {
         if (!IsIdle) return;
 
+        var targetFormat = (TargetFormat)SelectedTargetFormatIndex;
+
         foreach (var path in paths)
         {
             var ext = Path.GetExtension(path)?.ToLowerInvariant();
-            if (ext == ".msg" || ext == ".eml")
+            if (IsMatchingFormat(ext, targetFormat))
             {
                 if (!Files.Any(f => string.Equals(f.FullPath, path, StringComparison.OrdinalIgnoreCase)))
                 {
@@ -231,12 +233,25 @@ public class MainViewModel : ViewModelBase
         }
     }
 
+    private static bool IsMatchingFormat(string? extension, TargetFormat targetFormat)
+    {
+        if (extension == null) return false;
+
+        return targetFormat switch
+        {
+            TargetFormat.MsgOnly => extension == ".eml",
+            _ => extension == ".msg"
+        };
+    }
+
     public async Task AddFolderAsync(string folderPath)
     {
         if (!IsIdle || !Directory.Exists(folderPath)) return;
 
         IsScanning = true;
-        StatusText = $"Durchsuche Ordner rekursiv: {folderPath}...";
+        var targetFormat = (TargetFormat)SelectedTargetFormatIndex;
+        string formatHint = targetFormat == TargetFormat.MsgOnly ? " (Filter: nur .eml)" : " (Filter: nur .msg)";
+        StatusText = $"Durchsuche Ordner rekursiv: {folderPath}{formatHint}...";
         _actionCts = new CancellationTokenSource();
         var token = _actionCts.Token;
 
@@ -257,7 +272,7 @@ public class MainViewModel : ViewModelBase
                     .Where(p =>
                     {
                         var ext = Path.GetExtension(p)?.ToLowerInvariant();
-                        return ext == ".msg" || ext == ".eml";
+                        return IsMatchingFormat(ext, targetFormat);
                     });
 
                 foreach (var filePath in files)

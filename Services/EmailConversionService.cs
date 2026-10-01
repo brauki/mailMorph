@@ -24,11 +24,11 @@ public class EmailConversionService : IEmailConversionService
 
             var extension = file.Extension.ToLowerInvariant();
 
-            if (extension == ".msg" && (targetFormat == TargetFormat.Auto || targetFormat == TargetFormat.EmlOnly))
+            if (extension == ".msg" && targetFormat == TargetFormat.EmlOnly)
             {
                 return MsgToEml(file.FullName, targetFilePath, false, cancellationToken);
             }
-            else if (extension == ".eml" && (targetFormat == TargetFormat.Auto || targetFormat == TargetFormat.MsgOnly))
+            else if (extension == ".eml" && targetFormat == TargetFormat.MsgOnly)
             {
                 return EmlToMsg(file.FullName, targetFilePath, false, cancellationToken);
             }
@@ -48,11 +48,11 @@ public class EmailConversionService : IEmailConversionService
 
             var extension = file.Extension.ToLowerInvariant();
 
-            if (extension == ".msg" && (targetFormat == TargetFormat.Auto || targetFormat == TargetFormat.EmlOnly))
+            if (extension == ".msg" && targetFormat == TargetFormat.EmlOnly)
             {
                 return MsgToEml(file.FullName, string.Empty, true, cancellationToken);
             }
-            else if (extension == ".eml" && (targetFormat == TargetFormat.Auto || targetFormat == TargetFormat.MsgOnly))
+            else if (extension == ".eml" && targetFormat == TargetFormat.MsgOnly)
             {
                 return EmlToMsg(file.FullName, string.Empty, true, cancellationToken);
             }

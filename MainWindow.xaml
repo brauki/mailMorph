@@ -463,7 +463,6 @@
                             <!-- Format Selection -->
                             <TextBlock Text="Zielformat" Foreground="#888888" Margin="0,0,0,4" FontSize="12"/>
                             <ComboBox SelectedIndex="{Binding SelectedTargetFormatIndex, Mode=TwoWay}" IsEnabled="{Binding IsIdle}">
-                                <ComboBoxItem Content="Auto (Entgegengesetzt)"/>
                                 <ComboBoxItem Content="Nur zu EML"/>
                                 <ComboBoxItem Content="Nur zu MSG"/>
                             </ComboBox>

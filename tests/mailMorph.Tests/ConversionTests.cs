@@ -35,7 +35,7 @@ Hallo Welt! Dies ist ein automatisierter Test.";
             var service = new EmailConversionService();
             var fileInfo = new FileInfo(tempEml);
 
-            var simResult = await service.SimulateFileAsync(fileInfo, TargetFormat.Auto, CancellationToken.None);
+            var simResult = await service.SimulateFileAsync(fileInfo, TargetFormat.MsgOnly, CancellationToken.None);
 
             Assert.True(simResult.Success, $"Simulation failed: {simResult.ErrorMessage}");
         }
@@ -90,7 +90,7 @@ Konvertierungstest Inhalt.";
             var service = new EmailConversionService();
             var fileInfo = new FileInfo(tempFile);
 
-            var simResult = await service.SimulateFileAsync(fileInfo, TargetFormat.Auto, CancellationToken.None);
+            var simResult = await service.SimulateFileAsync(fileInfo, TargetFormat.EmlOnly, CancellationToken.None);
 
             Assert.False(simResult.Success, "Expected simulation to fail on corrupt file.");
             Assert.NotEmpty(simResult.ErrorMessage);

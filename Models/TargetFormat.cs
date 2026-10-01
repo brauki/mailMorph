@@ -2,7 +2,6 @@ namespace mailMorph.Models;
 
 public enum TargetFormat
 {
-    Auto = 0,
-    EmlOnly = 1,
-    MsgOnly = 2
+    EmlOnly = 0,
+    MsgOnly = 1
 }

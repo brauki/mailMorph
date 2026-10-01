@@ -48,10 +48,17 @@ public partial class MainWindow : Window
 
     private void SelectFiles()
     {
+        var targetFormat = ViewModel != null ? (Models.TargetFormat)ViewModel.SelectedTargetFormatIndex : Models.TargetFormat.EmlOnly;
+        string filter = targetFormat switch
+        {
+            Models.TargetFormat.MsgOnly => "EML Dateien (*.eml)|*.eml|Alle Dateien (*.*)|*.*",
+            _ => "Outlook MSG Dateien (*.msg)|*.msg|Alle Dateien (*.*)|*.*"
+        };
+
         var openFileDialog = new OpenFileDialog
         {
             Multiselect = true,
-            Filter = "Email Dateien (*.msg;*.eml)|*.msg;*.eml|Alle Dateien (*.*)|*.*"
+            Filter = filter
         };
 
         if (openFileDialog.ShowDialog() == true)
